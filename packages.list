@@ -1,1 +1,5 @@
-
+#### это заглушки 
+pkg://ripgrep?ver=14.1.0&type=deb&arch=amd64&license=MIT&sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855&link=https://github.com
+pkg://ripgrep?ver=14.1.0&type=binary&arch=amd64&license=MIT&sha256=8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4&link=https://github.com
+pkg://ripgrep?ver=14.1.0&type=binary&arch=arm64&license=MIT&sha256=2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae&link=https://github.com
+pkg://fd?ver=9.0.0&type=tar.gz&arch=amd64&license=Apache-2.0&sha256=4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a&link=https://github.com
